@@ -1,0 +1,207 @@
+body {
+    font-family:'Courier New', Courier, monospace;
+    text-align: center;
+    width: 720px;
+    margin: 5px auto;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 340px;
+    width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url("images/Oxford.jpg.png");
+    background-size: cover;
+    color: #F1FAEE;
+    text-shadow: 0px 0px 4px black;
+    
+    }
+    
+@font-face {
+    src: url("ElmsSans-VariableFont_wght.ttf"); 
+    
+ }
+ 
+ #darkborder {
+    background-color: #1D3557;
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    
+ }
+ 
+ #lightborder {
+    background-color: #457B9D;
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+ }
+
+
+
+
+.header {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    color: #1D3557;
+}
+
+
+.activities {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+   color: #1D3557;
+   
+   
+   }
+   
+   .container {
+   display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   margin-top: 30px;
+   gap: 15px
+   
+   }
+   
+   .section img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%; 
+   }
+      
+#unitext {
+    width: 200px;
+    
+}
+
+#castext {
+    width: 200px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+#puntext {
+    width: 200px;
+    
+}
+
+.infos {
+   display: flex;
+   justify-content: center;
+   gap: 20px;
+   color: #1D3557;
+}
+
+#textpixel {
+    width: 200px;    
+}
+
+.guide {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 50px;
+    background-color: #A8DADC;
+    border-radius: 10px;
+}
+
+.card {
+    width: 400px;
+    margin: 50px 160px 50px 160px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #A8DADC;
+    border-radius: 10px;
+    padding: 23px 13px;
+    color: #1D3557;
+    border-bottom: 5px solid #1D3557;
+    
+}
+    
+    
+
+
+.selfie {
+    width: 180px;
+    height: 260px;
+    
+    
+}
+
+#hiddenimg {
+    width: 980px;
+    height: 260px;
+    background-image: url("images/Selfie.png");
+    background-size: cover;
+    background-position: center;
+    transition: background-image 0.3s ease;
+}
+    
+#hiddenimg:hover {
+    background-image: url("images/Tibor.jpg");
+}
+    
+
+.background {
+    background-color: #F1FAEE;
+    padding-top: 15px
+}
+
+.mysection {
+    
+    margin-top: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #F1FAEE;
+    width: 720px;
+    color: #1D3557;
+    
+    
+}
+
+.button {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 40px;
+    justify-content: center;
+    width: 300px;
+    background-color: #ee0d0d;
+    padding: 10px 25px 10px 25px;
+    border-radius: 10px;
+    color: snow;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+.p-margin {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.box {
+    margin-top: 30px;
+}
+
+details {
+    
+    width: 697px;
+    padding: 10px;
+    border: 2px solid #1D3557;
+    margin-top: 20px;
+    background-color: #A8DADC;
+    
+    }
+    
+.p-size {
+    font-weight: bold;
+
+}
